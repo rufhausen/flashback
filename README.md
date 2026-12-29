@@ -2,7 +2,7 @@
 
 A Hammerhead Karoo extension that does one thing: **flash your rear light only while the radar sees a vehicle**, then put it back the way it was. The point is battery: the light stays off until there's actually someone behind you.
 
-Built for a Garmin Varia RTL 515/516 + Karoo 3. It should also work with any ANT+ light paired to the Karoo, and any radar the Karoo can read.
+Built for a Garmin Varia RTL 515/516 + Karoo 3. Also reported working with the Trek/Bontrager CarBack radar/light combo. It should work with any other ANT+ light paired to the Karoo, and any radar the Karoo can read.
 
 > [!WARNING]
 > **Use at your own risk. This is not a safety device.** Flashback is an unofficial hobby project, built almost entirely by an AI (Claude), and it relies on undocumented Karoo internals that firmware updates have already broken twice. Your light may not flash when a car is behind you. Read the [Disclaimer](#disclaimer) before installing.
@@ -130,8 +130,8 @@ JUnit (EPL-1.0) is used only for tests and isn't shipped in the APK.
 
 **Flashing-light rules vary.** Some places restrict when or how bicycle lights may flash, or require a steady light at night. Making sure your lighting is legal where you ride is up to you.
 
-**How it was made.** I'm a software developer, but I have no prior experience with Android, Kotlin, ANT+, or Karoo extension development. Flashback was designed, written and documented almost entirely by Claude (Anthropic's AI model), working in Claude Code, with me directing it and testing it on my own Karoo 3 and Varia. It hasn't had an independent code review or safety testing, and it has only been tried on that hardware. Treat it as an experiment, not a finished product.
+**How it was made.** I'm a software developer, but I have no prior experience with Android, Kotlin, ANT+, or Karoo extension development. Flashback was designed, written and documented almost entirely by Claude (Anthropic's AI model), working in Claude Code, with me directing it and testing it on my own Karoo 3 and Varia. It hasn't had an independent code review or safety testing, and beyond that hardware there's only a report of it working with the Trek/Bontrager CarBack. Treat it as an experiment, not a finished product.
 
-**Unofficial.** Flashback is not affiliated with, endorsed by, or supported by Hammerhead, SRAM, Garmin, or the KarooFireFly authors. Don't contact them for support with it. "Karoo", "Hammerhead", "Varia" and "Garmin" are trademarks of their respective owners and are used here only to describe compatibility. Sideloading third-party extensions may affect the support you get from those companies.
+**Unofficial.** Flashback is not affiliated with, endorsed by, or supported by Hammerhead, SRAM, Garmin, Trek/Bontrager, or the KarooFireFly authors. Don't contact them for support with it. "Karoo", "Hammerhead", "Varia", "Garmin", "Trek", "Bontrager" and "CarBack" are trademarks of their respective owners and are used here only to describe compatibility. Sideloading third-party extensions may affect the support you get from those companies.
 
 By installing or using Flashback you accept these terms. If you don't, don't install it.
